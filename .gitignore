@@ -7,7 +7,7 @@ nexa_data/
 
 # Secrets (API keys)
 .streamlit/secrets.toml
-
+.env
 # Python
 __pycache__/
 *.pyc
