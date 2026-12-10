@@ -1,0 +1,15 @@
+# NEVER commit these to GitHub / any public repo
+firebase-service-account.json
+*.firebase-adminsdk*.json
+
+# Local backup copies of user data
+nexa_data/
+
+# Secrets (API keys)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
